@@ -30,8 +30,8 @@ and copies `entry.png` to `MAKEFUN_OUTPUT_DIR/entry.png`.
 
 ## Verification
 
-- entry.png: 1024x1024, 182199 bytes,
-  sha256 `fdc6254731a4c6f673b10e7c7ea9e0e8cacab1145f26bfc745bd20d186dd10ea`
+- entry.png: 1024x1024, 182157 bytes,
+  sha256 `a8656d7f313f80313e588da2ac87256b8a55fde561bd497ec6e385b479f4ef21`
 - 50 stories (3 heroes + 10 cards + 37 ALSO), 10 regions
 - stdlib-venv simulation: exit 0, output sha256 matches the committed file
 - Deterministic: two renders produce byte-identical entry.png
